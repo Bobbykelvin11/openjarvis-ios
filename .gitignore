@@ -1,1 +1,5 @@
-$file:/workspace/openjarvis-ios/.gitignore
+*.xcodeproj
+build/
+DerivedData/
+.DS_Store
+OpenJarvis/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png
