@@ -1,0 +1,1 @@
+$file:/workspace/openjarvis-ios/scripts/generate_icon.py
